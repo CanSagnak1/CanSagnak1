@@ -1,142 +1,86 @@
-<div align="center">
+# Celal Can Sağnak
 
-# 👋 Hi, I'm <strong>Celal Can Sağnak</strong>
+**Mobil Uygulama Geliştirici (iOS / Android) | Bilgisayar Mühendisliği Öğrencisi @ Fırat Üniversitesi**
 
-<strong>Mobile Application Developer (iOS / Android)</strong>  
-<strong>Computer Engineering Student @ Fırat University</strong>  
-
-[💼 LinkedIn](https://www.linkedin.com/in/celal-can-sağnak-5b67b4192/) · 
-[🐙 GitHub](https://github.com/CanSagnak1) · 
-[📫 Mail](mailto:cllcnsgnk0@gmail.com)
+[LinkedIn Profilim](https://www.linkedin.com/in/celal-can-sağnak-5b67b4192/) | [GitHub Profilim](https://github.com/CanSagnak1) | [E-Posta Gönder](mailto:cllcnsgnk0@gmail.com)
 
 ---
 
-</div>
+## Özet
 
-## 🧭 About Me
+Hacettepe Üniversitesi Bilgisayar Programcılığı bölümünden mezun olduktan sonra, eğitimime Fırat Üniversitesi Bilgisayar Mühendisliği 4. sınıf öğrencisi olarak devam etmekteyim. Yazılım geliştirme sürecine Flutter ile çapraz platform çözümler üreterek başlamış olup, ilerleyen süreçte uzmanlık alanımı Native iOS (Swift/SwiftUI, UIKit) ekosistemi üzerine derinleştirdim. Gerektiğinde Android ve hibrit platformlarda da geliştirme yapabilmekteyim.
 
-Hacettepe Üniversitesi Bilgisayar Programcılığı mezunuyum ve şu anda Fırat Üniversitesi Bilgisayar Mühendisliği 4. sınıf öğrencisiyim.  
-Mobil geliştirmeye **Flutter** ile başlayıp zamanla **iOS (Swift/SwiftUI, UIKit)** tarafında derinleştim; ihtiyaç olduğunda Android ve çapraz platform tarafta da çalışıyorum.
+Mühendislik pratiğimi şu üç temel üzerine kurgulamaktayım:
+1. **BLE Tabanlı Sistemler:** Giyilebilir sağlık teknolojileri ve sensör verilerinin mobil cihazlarla entegrasyonu.
+2. **IoT ve Gömülü Sistemler:** Raspberry Pi tabanlı donanım-yazılım haberleşme protokolleri.
+3. **Mimari Yaklaşım:** Temiz kod (Clean Code), modüler mimari ve kullanıcı deneyimini odağa alan performanslı arayüz tasarımları.
 
-Odaklandığım başlıca alanlar:
-
-- BLE tabanlı **sağlık sensörleri** ve gerçek zamanlı veri takibi  
-- **Raspberry Pi** ile IoT projeleri ve donanım–yazılım entegrasyonu  
-- Temiz mimarili, **minimal ve performans odaklı iOS arayüzleri**
-
-Ayrıca **TÜBİTAK 2209-A** kapsamında, yolcu uçaklarında türbülans etkisini azaltmaya yönelik yapay zekâ destekli akıllı dengeleme sistemi projesinde **araştırmacı** olarak yer aldım.  
-Temiz kod, modüler mimari ve profesyonel dokümantasyon benim için sadece tercih değil, çalışma standardı.
+Ayrıca TÜBİTAK 2209-A kapsamında yürütülen akademik araştırmalarda araştırmacı olarak görev almış bulunmaktayım. Sürdürülebilir kod yapıları ve profesyonel teknik dokümantasyon, çalışma disiplinimin ayrılmaz bir parçasıdır.
 
 ---
 
-## 🛠 Tech Stack
+## Teknik Yetkinlikler
 
-### 🧩 Languages & Core
-
-- **Swift**, **Dart**, **JavaScript / TypeScript**, **Python**  
-- Temel: **C/C++**, **Java**
-
-### 📱 Mobile Development
-
-- **iOS:** Swift, SwiftUI, UIKit (Programmatic UI)  
-- **Cross-platform:** Flutter  
-
-### 🏗 Architecture & Patterns
-
-- **MVVM**, **VIPER**, **Modular Architecture**, **Clean Architecture Principles**
-
-### 🔧 Tools & Ecosystem
-
-- **Xcode**, **Git & GitHub**, **Swift Package Manager**, **CocoaPods**  
-- REST API tüketimi, hata/log analizi, profesyonel README & teknik dokümantasyon
-
-### 🔌 IoT & Hardware
-
-- **Raspberry Pi 3/4**  
-- Sensörler: **MAX30102**, **HC-SR04**, **DHT11**, vb.  
-- **I2C**, **GPIO**, Python ile sensör okuma ve işleme
+- **Programlama Dilleri:** Swift, Dart, JavaScript / TypeScript, Python, C/C++, Java
+- **Mobil Geliştirme:**
+  - **iOS:** Swift, SwiftUI, UIKit (Programmatic UI), Foundation, CoreBluetooth
+  - **Cross-Platform:** Flutter (Dart)
+- **Mimari & Tasarım Desenleri:** MVVM, VIPER, Modüler Mimari, Clean Architecture Prensipleri, Singleton, Observer Pattern
+- **Araçlar & Platformlar:** Xcode, Android Studio, Git & GitHub, Swift Package Manager (SPM), CocoaPods, RESTful API Entegrasyonları, Postman
+- **Gömülü Sistemler & IoT:** Raspberry Pi 3/4, I2C/GPIO Protokolleri, Sensör Entegrasyonu (MAX30102, HC-SR04, DHT11)
 
 ---
 
-## 📱 Selected Projects
+## Seçilmiş Projeler
 
-### 🔹 PurePath – Clean Route iOS App (Swift + MVVM)
+### PurePath – Clean Route iOS App
+Hava kalitesi verilerini ve çevresel faktörleri analizerek kullanıcıya en "temiz" rotayı sunmayı hedefleyen iOS tabanlı navigasyon uygulamasıdır.
+- **Teknolojiler:** Swift, Programmatic UIKit, MVVM.
+- **Öne Çıkanlar:** Yeniden kullanılabilir UI bileşenleri (CardView, PillLabel) ile özelleştirilmiş tasarım sistemi ve karanlık mod desteği.
+- **Bağlantı:** [App Store Linki](https://apps.apple.com/tr/app/pure-path/id6754566417?l=tr)
 
-Minimal ve temiz bir rota deneyimi sunmayı hedefleyen, hava kalitesi ve çevresel faktörleri merkeze alan bir iOS uygulaması.
+### Lingoverse – Modern Dictionary App
+Kişisel gelişim odaklı, kelime keşfi sağlayan kapsamlı bir sözlük uygulamasıdır. Kendi geliştirdiğim WordKit paketi üzerine inşa edilmiştir.
+- **Teknolojiler:** Swift, VIPER Mimarisi.
+- **Öne Çıkanlar:** View, Presenter, Interactor, Router ve Entity katmanlarının tam izolasyonu ile test edilebilir, modüler yapı.
 
-- Programmatic UIKit ve **MVVM** mimarisiyle geliştirildi.  
-- **CardView**, **PillLabel**, **EmptyState** gibi yeniden kullanılabilir UI bileşenleri tasarlandı.  
-- Tutarlı bir **design system** ve karanlık tema uyumlu arayüz kurgulandı.  
+### WordKit – Dictionary API Swift Package (SPM)
+Sözlük tabanlı uygulamalar için API isteklerini, veri modellemeyi ve hata yönetimini soyutlayan açık kaynaklı Swift kütüphanesi.
+- **Teknolojiler:** Swift Package Manager, Networking.
+- **Öne Çıkanlar:** `WordKitClient` üzerinden servis katmanı yönetimi ve detaylı teknik dokümantasyon.
+- **Repo:** [GitHub - WordKit](https://github.com/CanSagnak1/WordKit)
 
-👉 App Store: `https://apps.apple.com/tr/app/pure-path/id6754566417?l=tr`
-
----
-
-### 🔹 Lingoverse – Modern Dictionary App (iOS, VIPER)
-
-Kendi geliştirdiğim **WordKit** SPM paketi üzerine kurulu, **VIPER** mimarisiyle geliştirilen modern bir sözlük & kelime keşif uygulaması.
-
-- Katmanlı ve modüler yapı: **View, Presenter, Interactor, Router, Entity** ayrımı.  
-- Programmatic UIKit ve tasarım sistemi odaklı UI bileşenleri.  
-- Genişlemeye ve test etmeye uygun, profesyonel mimari.
-
----
-
-### 🔹 WordKit – Dictionary API Swift Package (SPM)
-
-Dictionary API’yi soyutlayan ve projelerimde tekrar tekrar kullandığım bir **Swift Package**.
-
-- Model, istemci (`WordKitClient`), hata yönetimi ve servis katmanı tasarımı.  
-- Dokümantasyon ve kullanım örnekleri ile birlikte profesyonel SPM paketi.
-
-👉 Repo: `https://github.com/CanSagnak1/WordKit`
+### Raspberry Pi – Health & Distance Alert Systems
+Sağlık verilerinin takibi ve mesafe uyarı sistemleri üzerine geliştirilmiş IoT prototipleri.
+- **Donanım/Yazılım:** Raspberry Pi, Python, MAX30102 (Nabız/SpO2), HC-SR04.
+- **Öne Çıkanlar:** I2C protokolü üzerinden sensör kalibrasyonu, gerçek zamanlı veri işleme ve buzzer/LED tetikleme algoritmaları.
 
 ---
 
-### 🔹 Raspberry Pi – Health & Distance Alert Systems (IoT)
+## Akademik Araştırmalar
 
-Raspberry Pi ile sağlık ve mesafe odaklı prototipler geliştirdim.
+**TÜBİTAK 2209-A Araştırma Projesi**
+*Proje Adı: Yolcu Uçaklarında Türbülans Etkisini Azaltmaya Yönelik Yapay Zeka Destekli Akıllı Dengeleme Sistemi*
 
-- **MAX30102** ile nabız & SpO₂ ölçümü.  
-- **HC-SR04** ile mesafe ölçümü, buzzer + LED kombinasyonları ile uyarı sistemleri.  
-- I2C tarama, sensör kalibrasyonu, bağlantı ve donanım sorunlarını sistematik olarak çözme.
-
----
-
-## 🎓 Research & Academia
-
-### TÜBİTAK 2209-A – Researcher  
-**“Yolcu Uçaklarında Türbülans Etkisini Azaltmaya Yönelik Yapay Zeka Destekli Akıllı Dengeleme Sistemi”**
-
-- Türbülans etkisini azaltmaya yönelik **yapay zekâ tabanlı dengeleme stratejileri** üzerinde çalıştım.  
-- Veri toplama, modelleme ve simülasyon süreçlerine katkı sağladım.  
-- Ara rapor ve teknik dokümantasyon hazırlanmasında aktif rol aldım.
+Bu projede **Araştırmacı** sıfatıyla yer alınmıştır. Türbülans anında uçak gövdesindeki titreşimleri minimize edecek yapay zeka destekli dengeleme algoritmaları üzerine çalışılmış, veri setlerinin oluşturulması ve simülasyon süreçlerine katkı sağlanmıştır. Proje kapsamında teknik raporlama ve literatür taraması gerçekleştirilmiştir.
 
 ---
 
-## 🎓 Education
+## Eğitim Bilgileri
 
-- **Fırat Üniversitesi – Bilgisayar Mühendisliği (Lisans)**  
-  4. sınıf · *(Expected graduation: [yıl])* · Elazığ, Türkiye  
-  - Bitirme Projesi: BLE tabanlı sensörlerden sağlık verisi ölçüp iOS uygulaması ile gerçek zamanlı gösterim.
+**Fırat Üniversitesi – Bilgisayar Mühendisliği (Lisans)**
+*Elazığ, Türkiye | Devam Ediyor (4. Sınıf)*
+- **Bitirme Projesi:** BLE (Bluetooth Low Energy) tabanlı sensörler aracılığıyla toplanan sağlık verilerinin, geliştirilen iOS uygulaması üzerinde gerçek zamanlı görselleştirilmesi ve analizi.
 
-- **Hacettepe Üniversitesi – Bilgisayar Programcılığı (Ön Lisans)**  
-  *(Mezuniyet yılı: [yıl])* · Ankara, Türkiye  
-
----
-
-## 🌐 Languages
-
-- **Turkish:** Native  
-- **English:** Comfortable with technical documentation & development
+**Hacettepe Üniversitesi – Bilgisayar Programcılığı (Ön Lisans)**
+*Ankara, Türkiye | Mezun*
 
 ---
 
-<div align="center">
+## İletişim
 
-📫 <strong>Let’s connect:</strong>  
-<a href="mailto:cllcnsgnk0@gmail.com">cllcnsgnk0@gmail.com</a> · 
-<a href="https://www.linkedin.com/in/celal-can-sağnak-5b67b4192/">LinkedIn</a> · 
-<a href="https://github.com/CanSagnak1">GitHub</a>
+Projeler, iş birlikleri veya teknik detaylar hakkında görüşmek için aşağıdaki kanallar üzerinden iletişime geçebilirsiniz.
 
-</div>
+- **E-Posta:** cllcnsgnk0@gmail.com
+- **LinkedIn:** [linkedin.com/in/celal-can-sağnak-5b67b4192](https://www.linkedin.com/in/celal-can-sağnak-5b67b4192/)
+- **GitHub:** [github.com/CanSagnak1](https://github.com/CanSagnak1)
